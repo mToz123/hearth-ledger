@@ -1,0 +1,5 @@
+out/
+node_modules/
+.pw/
+playwright-report/
+test-results/

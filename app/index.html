@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth Ledger — Household Budget</title>
+<meta name="description" content="Hearth Ledger keeps one household's money in plain sight: income, spending, budgets, goals and bills, all on one page.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true">⌂</span>
+    <span class="brand-name">Hearth Ledger</span>
+    <span class="brand-sub">The Alvarez household</span>
+  </a>
+  <nav class="topnav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+</header>
+<main id="app" aria-live="polite"></main>
+<nav class="bottomnav" aria-label="Sections on phone">
+  <a href="#/" data-route="">⌂<span>Home</span></a>
+  <a href="#/transactions" data-route="transactions">⇄<span>Money</span></a>
+  <a href="#/budgets" data-route="budgets">▤<span>Budgets</span></a>
+  <a href="#/goals" data-route="goals">◎<span>Goals</span></a>
+  <a href="#/bills" data-route="bills">▦<span>Bills</span></a>
+  <a href="#/reports" data-route="reports">▥<span>Reports</span></a>
+</nav>
+<footer class="foot">
+  <p>Hearth Ledger — your money, kept at home. Data stays in this browser; nothing leaves it.</p>
+  <p><button class="linklike" id="resetData" type="button">Reset demo data</button></p>
+</footer>
+</body>
+</html>
